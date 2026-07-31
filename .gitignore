@@ -20,7 +20,6 @@ vendor/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -35,8 +34,6 @@ Thumbs.db
 builder.json
 
 # Local development
-.env
-.env.local
 *.local
 
 # Temporary files
@@ -50,3 +47,5 @@ temp/
 # Debug files
 debug/
 __debug_bin*
+config.bat
+node_modules
